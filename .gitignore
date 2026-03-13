@@ -1,0 +1,11 @@
+*.o
+.vscode/
+.DS_Store
+.build
+coding-style-reports.log
+bin
+vgcore*
+__pycache__/
+*.py[cod]
+*.bash
+
